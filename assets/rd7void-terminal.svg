@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="470" viewBox="0 0 1280 470" role="img" aria-labelledby="title desc">
+<title id="title">RD7VOID — ASCII personal workspace</title><desc id="desc">Dark terminal artwork with the name RD7VOID drawn in ASCII and a geometric ASCII portal. Desktop, Android and web.</desc>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#84f7ba" stroke-opacity=".06"/></pattern><radialGradient id="glow"><stop stop-color="#154532" stop-opacity=".65"/><stop offset="1" stop-color="#080e0d" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="1278" height="468" rx="18" fill="#080e0d" stroke="#254738"/>
+<rect x="2" y="55" width="1276" height="413" rx="16" fill="url(#grid)"/>
+<ellipse cx="1035" cy="254" rx="270" ry="222" fill="url(#glow)"/>
+<path d="M 1 54 H 1279" stroke="#254738"/>
+<circle cx="28" cy="28" r="5" fill="#ef706b"/><circle cx="48" cy="28" r="5" fill="#e7bb61"/><circle cx="68" cy="28" r="5" fill="#79e8a0"/>
+<g font-family="'DejaVu Sans Mono','Courier New',monospace">
+<text x="100" y="33" fill="#94aba1" font-size="13" letter-spacing="1.7">rd7void / personal workspace</text>
+<text x="1144" y="33" fill="#6f9782" font-size="12">ASCII / 01</text>
+<text x="53" y="112" fill="#9eb9aa" font-size="15" letter-spacing="3">INDEPENDENT BUILDER</text>
+<text x="48" y="174" font-size="28" fill="#9dffbe" opacity="1" xml:space="preserve"><tspan x="48" dy="0"> ____  ____ _____ __     _____ ___ ____  </tspan><tspan x="48" dy="35">|  _ \|  _ \___  |\ \   / / _ \_ _|  _ \ </tspan><tspan x="48" dy="35">| |_) | | | | / /  \ \ / / | | | || | | |</tspan><tspan x="48" dy="35">|  _ &lt;| |_| |/ /    \ V /| |_| | || |_| |</tspan><tspan x="48" dy="35">|_| \_\____//_/      \_/  \___/___|____/ </tspan></text>
+<text x="858" y="133" font-size="17" fill="#72e6a4" opacity="0.8" xml:space="preserve"><tspan x="858" dy="0">          .--------.          </tspan><tspan x="858" dy="23">      .-==  .----.  ==-.      </tspan><tspan x="858" dy="23">    .==   .\      /.   ==.    </tspan><tspan x="858" dy="23">   /==   /  \    /  \   ==\   </tspan><tspan x="858" dy="23">  |==   |    \  /    |   ==|  </tspan><tspan x="858" dy="23">  |==   |     \/     |   ==|  </tspan><tspan x="858" dy="23">  |==   |     /\     |   ==|  </tspan><tspan x="858" dy="23">   \==   \   /  \   /   ==/   </tspan><tspan x="858" dy="23">    \==   `--------\&#x27;   ==/    </tspan><tspan x="858" dy="23">      `-==.        .==-\&#x27;      </tspan><tspan x="858" dy="23">          `--------\&#x27;          </tspan></text>
+<rect x="52" y="365" width="4" height="37" rx="1" fill="#9dffbe"/>
+<text x="74" y="379" fill="#ebf3ee" font-size="19">DESKTOP  /  ANDROID  /  WEB</text>
+<text x="74" y="404" fill="#8ca99a" font-size="14">Interfaces. Ferramentas. Codigo em movimento.</text>
+<text x="1047" y="415" fill="#6f9782" font-size="13">[ RD7 / VOID ]</text>
+</g></svg>
