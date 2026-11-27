@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0C10"/>
+      <stop offset="55%" stop-color="#14090E"/>
+      <stop offset="100%" stop-color="#0B0C10"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="0.22" cy="0.35" r="0.55">
+      <stop offset="0%" stop-color="#E02236" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#E02236" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="0.82" cy="0.68" r="0.5">
+      <stop offset="0%" stop-color="#9E1424" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#9E1424" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E02236" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#E02236" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#FF4D62" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#E02236" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A1624" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#DC2235" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8A1624" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E02236" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF475E" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E02236" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F6F7FA"/>
+      <stop offset="100%" stop-color="#FF5A6E"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="1200" height="320" rx="16"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      .title { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 900; letter-spacing: 8px; }
+      .sub { font-family: 'Segoe UI', system-ui, sans-serif; font-weight: 600; letter-spacing: 3px; }
+      @keyframes floatWave1 {
+        0%, 100% { transform: translateX(0px) translateY(0px); }
+        50% { transform: translateX(-36px) translateY(8px); }
+      }
+      @keyframes floatWave2 {
+        0%, 100% { transform: translateX(0px) translateY(0px); }
+        50% { transform: translateX(42px) translateY(-10px); }
+      }
+      @keyframes scanline {
+        0% { transform: translateY(-60px); }
+        100% { transform: translateY(340px); }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; r: 4.5; }
+        50% { opacity: 0.45; r: 6; }
+      }
+      @keyframes drift {
+        0%, 100% { transform: translateY(0px); opacity: 0.8; }
+        50% { transform: translateY(-10px); opacity: 0.3; }
+      }
+      .w1 { animation: floatWave1 9s ease-in-out infinite; }
+      .w2 { animation: floatWave2 12s ease-in-out infinite; }
+      .scanner { animation: scanline 6.5s linear infinite; }
+      .cursor { animation: blink 1s step-end infinite; }
+      .dot { animation: pulseDot 2.2s ease-in-out infinite; }
+      .p1 { animation: drift 4.2s ease-in-out infinite; }
+      .p2 { animation: drift 5.6s ease-in-out infinite 1.2s; }
+      .p3 { animation: drift 4.8s ease-in-out infinite 2.1s; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#glowL)"/>
+    <rect width="1200" height="320" fill="url(#glowR)"/>
+
+    <!-- Subtle cyber grid -->
+    <g stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1">
+      <path d="M0 64 H1200 M0 128 H1200 M0 192 H1200 M0 256 H1200"/>
+      <path d="M120 0 V320 M240 0 V320 M360 0 V320 M480 0 V320 M600 0 V320 M720 0 V320 M840 0 V320 M960 0 V320 M1080 0 V320"/>
+    </g>
+
+    <!-- Animated crimson silk waves -->
+    <g class="w1">
+      <path d="M-80 230 C160 150, 360 295, 620 205 C880 115, 1040 265, 1300 185" stroke="url(#wave1)" stroke-width="2.5" fill="none"/>
+      <path d="M-80 250 C180 175, 380 310, 640 225 C900 140, 1060 280, 1300 205" stroke="url(#wave2)" stroke-width="1.5" fill="none"/>
+    </g>
+    <g class="w2">
+      <path d="M-100 115 C190 45, 420 175, 690 95 C940 20, 1080 145, 1320 75" stroke="url(#wave2)" stroke-width="2" fill="none"/>
+    </g>
+
+    <!-- Sweeping scanner beam -->
+    <rect class="scanner" x="0" y="0" width="1200" height="44" fill="url(#scan)"/>
+
+    <!-- Orbiting micro-sparks -->
+    <circle class="p1" cx="195" cy="96" r="2.2" fill="#FF5A6E"/>
+    <circle class="p2" cx="980" cy="84" r="2.6" fill="#E02236"/>
+    <circle class="p3" cx="845" cy="238" r="2" fill="#FF8C9A"/>
+    <circle class="p1" cx="340" cy="242" r="1.8" fill="#E02236"/>
+    <circle class="p2" cx="1070" cy="195" r="2.2" fill="#FF5A6E"/>
+
+    <!-- Corner HUD brackets -->
+    <g stroke="#E02236" stroke-opacity="0.7" stroke-width="2">
+      <path d="M22 44 V22 H44"/>
+      <path d="M1178 44 V22 H1156"/>
+      <path d="M22 276 V298 H44"/>
+      <path d="M1178 276 V298 H1156"/>
+    </g>
+
+    <!-- Top status strip -->
+    <circle class="dot" cx="56" cy="46" r="4.5" fill="#E02236"/>
+    <text x="72" y="51" class="mono" font-size="13" fill="#B8BCC8" letter-spacing="1.5">SYS.RD7VOID // ONLINE</text>
+    <text x="1144" y="51" text-anchor="end" class="mono" font-size="12.5" fill="#8A8E99" letter-spacing="1.5">WINDOWS • ANDROID • WEB • HARDWARE</text>
+
+    <!-- Main Brand Title -->
+    <text x="600" y="154" text-anchor="middle" class="title" font-size="74" fill="#E02236" opacity="0.24" dx="3" dy="2">RD7VOID</text>
+    <text x="600" y="154" text-anchor="middle" class="title" font-size="74" fill="url(#titleGrad)">RD7VOID</text>
+
+    <!-- Subtitle -->
+    <text x="600" y="194" text-anchor="middle" class="sub" font-size="15.5" fill="#C6CAD6">IDEIAS VIRAM INTERFACES  •  INTERFACES VIRAM FERRAMENTAS</text>
+
+    <!-- Terminal command pill -->
+    <rect x="330" y="224" width="540" height="44" rx="10" fill="#121319" fill-opacity="0.86" stroke="#E02236" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="352" y="251" class="mono" font-size="14.5" fill="#E02236">rd7void@dev:~$</text>
+    <text x="488" y="251" class="mono" font-size="14.5" fill="#F2F3F5">build --rust --desktop --android --ship</text>
+    <rect class="cursor" x="844" y="237" width="9" height="18" rx="1.5" fill="#E02236"/>
+
+    <!-- Outer glass border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.5" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.5"/>
+  </g>
+</svg>

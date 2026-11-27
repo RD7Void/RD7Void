@@ -1,46 +1,101 @@
 <div align="center">
 
-<img src="assets/rd7void-terminal.svg" width="100%" alt="RD7VOID em arte ASCII — desktop, Android e web" />
+<img src="assets/hero-banner.svg" width="100%" alt="RD7VOID — Desktop, Android, Web & Hardware" />
 
-### Ideias viram interfaces. Interfaces viram ferramentas.
+<br />
 
-Aplicativos para **Windows e Android**, interfaces web e projetos do universo **Nexory**.
+[![Profile Views](https://komarev.com/ghpvc/?username=RD7Void&label=VISITAS&color=DC2235&style=for-the-badge)](https://github.com/RD7Void)
+[![GitHub Followers](https://img.shields.io/github/followers/RD7Void?label=SEGUIDORES&color=181920&labelColor=8A1624&style=for-the-badge)](https://github.com/RD7Void)
+[![Public Repos](https://img.shields.io/badge/REPOSITÓRIOS-EXPLORAR-DC2235?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RD7Void?tab=repositories)
 
-[Projetos](https://github.com/RD7Void?tab=repositories) &nbsp; / &nbsp; [Nexory Store](https://github.com/RD7Void/NexoryStore) &nbsp; / &nbsp; [Nexory Cloud](https://github.com/RD7Void/NexoryCloud)
+<br />
+
+**[M355 Studio](https://github.com/RD7Void/M355-Studio)** &nbsp;•&nbsp;
+**[RD7 TV Studio](https://github.com/RD7Void/rd7-tv-studio)** &nbsp;•&nbsp;
+**[Nexory Store](https://github.com/RD7Void/NexoryStore)** &nbsp;•&nbsp;
+**[Nexory Cloud](https://github.com/RD7Void/NexoryCloud)** &nbsp;•&nbsp;
+**[RD7Installer](https://github.com/RD7Void/RD7Installer)**
 
 </div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+### `01 //` Destaque Principal — M355 Studio
+
+<div align="center">
+  <a href="https://github.com/RD7Void/M355-Studio">
+    <img src="https://raw.githubusercontent.com/RD7Void/M355-Studio/main/assets/studio-preview.png" width="88%" alt="M355 Studio por RD7 Void" />
+  </a>
+  <p>
+    <strong><a href="https://github.com/RD7Void/M355-Studio">M355 Studio</a></strong> — Software moderno em <strong>Rust</strong> (eframe/egui + Win32 HID) criado para o mouse gamer <strong>Marvo M355</strong>, com cards em <em>Liquid Glass</em>, fundo <em>Silk Waves</em>, <em>Arc Cursor</em>, 3 idiomas (PT-BR / EN / 中文), presets de PUBG e engenharia reversa documentada.
+  </p>
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+### `02 //` Projetos em Destaque
+
+| Projeto | Stack / Área | O que você encontra |
+| :--- | :--- | :--- |
+| **[M355 Studio](https://github.com/RD7Void/M355-Studio)** | `Rust` `Win32 HID` `egui` | Utilitário portátil e moderno para o mouse gamer Marvo M355 com polling USB, DPI, 9 botões, macros com pastas e perfis `.json`. |
+| **[RD7 TV Studio](https://github.com/RD7Void/rd7-tv-studio)** | `Tauri v2` `JS` `LG webOS` | Painel desktop para TVs LG webOS com controle remoto, instalação de apps, RD7 TV, temas e slideshow. |
+| **[Nexory Store](https://github.com/RD7Void/NexoryStore)** | `Android` `GitHub` | Aplicativo Android para buscar, baixar e instalar APKs e APKMs com atualizações automáticas pelo GitHub. |
+| **[Nexory Cloud](https://github.com/RD7Void/NexoryCloud)** | `Cloud` `Discord` | Gerenciador de projetos, biblioteca e downloads com integração ao GitHub e Discord. |
+| **[RD7Installer](https://github.com/RD7Void/RD7Installer)** | `Android` `Packages` | Instalador direto e rápido de pacotes `APK`, `XAPK` e `APKM`. |
+| **[GrafeoTK-O.S](https://github.com/RD7Void/GrafeoTK-O.S)** | `Desktop` `Gestão` | Software desktop de Ordem de Serviço focado em produtividade prática. |
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+### `03 //` Arquitetura & Caixa de Ferramentas
+
+<div align="center">
+  <img src="assets/stack-radar.svg" width="100%" alt="Stack e especialidades do RD7 Void" />
+</div>
+
+<br />
+
+<div align="center">
+
+![Rust](https://img.shields.io/badge/Rust-14151B?style=for-the-badge&logo=rust&logoColor=E02236)
+![TypeScript](https://img.shields.io/badge/TypeScript-14151B?style=for-the-badge&logo=typescript&logoColor=FF5A6E)
+![Python](https://img.shields.io/badge/Python-14151B?style=for-the-badge&logo=python&logoColor=E02236)
+![C++](https://img.shields.io/badge/C%2B%2B-14151B?style=for-the-badge&logo=cplusplus&logoColor=FF5A6E)
+![C#](https://img.shields.io/badge/C%23-14151B?style=for-the-badge&logo=sharp&logoColor=E02236)
+![Flutter](https://img.shields.io/badge/Dart%20%2F%20Flutter-14151B?style=for-the-badge&logo=flutter&logoColor=FF5A6E)
+![Tauri](https://img.shields.io/badge/Tauri%20v2-14151B?style=for-the-badge&logo=tauri&logoColor=E02236)
+![Windows](https://img.shields.io/badge/Win32%20%2F%20HID-14151B?style=for-the-badge&logo=windows&logoColor=FF5A6E)
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+### `04 //` Telemetria ao Vivo
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=RD7Void&show_icons=true&hide_border=true&bg_color=111218&title_color=E02236&icon_color=FF5A6E&text_color=D8DAE2" height="165" alt="GitHub Stats RD7Void" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RD7Void&layout=compact&hide_border=true&bg_color=111218&title_color=E02236&text_color=D8DAE2" height="165" alt="Top Languages RD7Void" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RD7Void&bg_color=111218&color=D8DAE2&line=E02236&point=FFFFFF&area=true&area_color=8A1624&hide_border=true" width="100%" alt="Gráfico de atividade RD7Void" />
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ```text
 rd7void@workspace:~$ whoami
 
   RD7VOID
-  ├── desktop     interfaces e ferramentas para Windows
-  ├── android     apps, instalacao e distribuicao
-  └── web         sites, paineis e integracoes
-
-rd7void@workspace:~$ next
-  construir > testar > refinar > publicar
+  ├── desktop     interfaces modernas, utilitários nativos e drivers HID (Windows)
+  ├── android     apps, empacotamento APK/XAPK/APKM e distribuição
+  ├── web         painéis, automações, cloud e integrações
+  └── mindset     construir > testar > refinar > publicar
 ```
-
-### 01 / Projetos em destaque
-
-| Projeto | O que você encontra |
-| :--- | :--- |
-| **[Nexory Store](https://github.com/RD7Void/NexoryStore)** | Aplicativo Android para buscar, baixar e instalar APKs e APKMs, com atualizações pelo GitHub. |
-| **[Nexory Cloud](https://github.com/RD7Void/NexoryCloud)** | Gerenciador de projetos, biblioteca e downloads, com integração ao GitHub e Discord. |
-| **[RD7Installer](https://github.com/RD7Void/RD7Installer)** | Instalador de pacotes APK, XAPK e APKM. |
-
-### 02 / Caixa de ferramentas
-
-`Rust` &nbsp; `Python` &nbsp; `C#` &nbsp; `C++` &nbsp; `TypeScript` &nbsp; `Dart / Flutter`
-
-Interfaces, automação, integrações e ferramentas que resolvem problemas concretos.
 
 <div align="center">
 
-**[Explorar todos os repositórios públicos →](https://github.com/RD7Void?tab=repositories)**
-
-<br />
-<img src="assets/footer.svg" width="100%" alt="Build. Break. Rebuild." />
+<img src="assets/footer-wave.svg" width="100%" alt="Build. Break. Rebuild. — RD7VOID" />
 
 </div>

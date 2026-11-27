@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 16" width="1200" height="16" fill="none">
+  <defs>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E02236" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF475E" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#E02236" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes slide {
+        0% { transform: translateX(-260px); }
+        100% { transform: translateX(1260px); }
+      }
+      .beam { animation: slide 3.6s ease-in-out infinite; }
+    </style>
+  </defs>
+  <line x1="0" y1="8" x2="1200" y2="8" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+  <rect class="beam" x="0" y="6.5" width="240" height="3" rx="1.5" fill="url(#pulse)"/>
+</svg>

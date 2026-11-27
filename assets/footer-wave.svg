@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="1200" height="116" fill="none">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0C10"/>
+      <stop offset="50%" stop-color="#190A10"/>
+      <stop offset="100%" stop-color="#0B0C10"/>
+    </linearGradient>
+    <linearGradient id="fw1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E02236" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#E02236" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#E02236" stop-opacity="0.08"/>
+    </linearGradient>
+    <clipPath id="fclip">
+      <rect width="1200" height="116" rx="14"/>
+    </clipPath>
+    <style>
+      .f { font-family: 'Cascadia Code', Consolas, monospace; letter-spacing: 5px; }
+      @keyframes sway {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(-44px); }
+      }
+      .sw { animation: sway 8s ease-in-out infinite; }
+    </style>
+  </defs>
+  <g clip-path="url(#fclip)">
+    <rect width="1200" height="116" fill="url(#fbg)"/>
+    <path class="sw" d="M-80 84 C180 34, 420 118, 680 68 C940 18, 1120 96, 1340 54 L1340 124 L-80 124 Z" fill="url(#fw1)"/>
+    <text x="600" y="64" text-anchor="middle" class="f" font-size="14" fill="#F2F3F5">BUILD  •  BREAK  •  REBUILD  —  RD7VOID</text>
+    <rect x="0.75" y="0.75" width="1198.5" height="114.5" rx="13.5" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+  </g>
+</svg>

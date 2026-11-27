@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="1200" height="184" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#171922"/>
+      <stop offset="100%" stop-color="#101117"/>
+    </linearGradient>
+    <linearGradient id="barFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9A1424"/>
+      <stop offset="100%" stop-color="#FF475E"/>
+    </linearGradient>
+    <style>
+      .t { font-family: 'Segoe UI', system-ui, sans-serif; font-weight: 700; }
+      .m { font-family: 'Cascadia Code', Consolas, monospace; }
+      @keyframes glowBar {
+        0%, 100% { opacity: 0.82; }
+        50% { opacity: 1; }
+      }
+      .bar { animation: glowBar 3s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Card 1: Desktop & Hardware -->
+  <rect x="0.5" y="0.5" width="386" height="183" rx="12" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <rect x="18" y="18" width="4" height="22" rx="2" fill="#E02236"/>
+  <text x="32" y="34" class="t" font-size="16" fill="#F2F3F5">DESKTOP &amp; HARDWARE</text>
+  <text x="18" y="66" class="m" font-size="12.5" fill="#B8BCC8">Rust • eframe/egui • Tauri v2 • Win32 HID</text>
+  <text x="18" y="88" class="m" font-size="12" fill="#8A8E99">C# • C++ • Reverse Engineering (Ghidra/Frida)</text>
+  <rect x="18" y="114" width="350" height="6" rx="3" fill="#252834"/>
+  <rect class="bar" x="18" y="114" width="322" height="6" rx="3" fill="url(#barFill)"/>
+  <text x="18" y="144" class="m" font-size="11.5" fill="#FF5A6E">● M355 Studio • RD7 TV Studio • GrafeoTK</text>
+  <text x="368" y="166" text-anchor="end" class="m" font-size="11" fill="#6F7482">WINDOWS x64 / NATIVE</text>
+
+  <!-- Card 2: Android & Distribution -->
+  <rect x="407" y="0.5" width="386" height="183" rx="12" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <rect x="425" y="18" width="4" height="22" rx="2" fill="#E02236"/>
+  <text x="439" y="34" class="t" font-size="16" fill="#F2F3F5">ANDROID &amp; ECOSSISTEMA</text>
+  <text x="425" y="66" class="m" font-size="12.5" fill="#B8BCC8">Dart • Flutter • APK / XAPK / APKM</text>
+  <text x="425" y="88" class="m" font-size="12" fill="#8A8E99">Auto-update via GitHub Releases • Nexory</text>
+  <rect x="425" y="114" width="350" height="6" rx="3" fill="#252834"/>
+  <rect class="bar" x="425" y="114" width="298" height="6" rx="3" fill="url(#barFill)"/>
+  <text x="425" y="144" class="m" font-size="11.5" fill="#FF5A6E">● Nexory Store • RD7Installer</text>
+  <text x="775" y="166" text-anchor="end" class="m" font-size="11" fill="#6F7482">MOBILE / PACKAGES</text>
+
+  <!-- Card 3: Web, Cloud & Automation -->
+  <rect x="813.5" y="0.5" width="386" height="183" rx="12" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <rect x="831.5" y="18" width="4" height="22" rx="2" fill="#E02236"/>
+  <text x="845.5" y="34" class="t" font-size="16" fill="#F2F3F5">WEB, CLOUD &amp; AUTOMATION</text>
+  <text x="831.5" y="66" class="m" font-size="12.5" fill="#B8BCC8">TypeScript • Python • APIs • Discord</text>
+  <text x="831.5" y="88" class="m" font-size="12" fill="#8A8E99">UI Design • Liquid Glass • Motion • Bots</text>
+  <rect x="831.5" y="114" width="350" height="6" rx="3" fill="#252834"/>
+  <rect class="bar" x="831.5" y="114" width="310" height="6" rx="3" fill="url(#barFill)"/>
+  <text x="831.5" y="144" class="m" font-size="11.5" fill="#FF5A6E">● Nexory Cloud • Nexory Liberdade</text>
+  <text x="1181.5" y="166" text-anchor="end" class="m" font-size="11" fill="#6F7482">FULLSTACK / INTEGRATIONS</text>
+</svg>
