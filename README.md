@@ -79,7 +79,7 @@
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RD7Void&bg_color=111218&color=D8DAE2&line=E02236&point=FFFFFF&area=true&area_color=8A1624&hide_border=true" width="100%" alt="Gráfico de atividade RD7Void" />
+  <img src="https://streak-stats.demolab.com/?user=RD7Void&hide_border=true&background=111218&ring=E02236&fire=FF475E&currStreakLabel=E02236&sideLabels=D8DAE2&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8A8E99&stroke=252834" width="58%" alt="Sequência de contribuições RD7Void" />
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
