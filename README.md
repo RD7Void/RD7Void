@@ -10,6 +10,7 @@
 
 <br />
 
+**[ARTEX · BY RD7](https://github.com/RD7Void/ARTEX-RD7)** &nbsp;•&nbsp;
 **[M355 Studio](https://github.com/RD7Void/M355-Studio)** &nbsp;•&nbsp;
 **[RD7 TV Studio](https://github.com/RD7Void/rd7-tv-studio)** &nbsp;•&nbsp;
 **[Nexory Store](https://github.com/RD7Void/NexoryStore)** &nbsp;•&nbsp;
@@ -37,6 +38,7 @@
 
 | Projeto | Stack / Área | O que você encontra |
 | :--- | :--- | :--- |
+| **[ARTEX · BY RD7](https://github.com/RD7Void/ARTEX-RD7)** | `Go` `Next.js 16` `Rust` `WebGL2` | Versão modificada do ARTEX (créditos `BaaRai/ARTEX`) com interface *Obsidian Glass*, fundo *Ghost Fibers*, *Electric Logo*, inicializador nativo multiplataforma e ponte Antigravity. |
 | **[M355 Studio](https://github.com/RD7Void/M355-Studio)** | `Rust` `Win32 HID` `egui` | Utilitário portátil e moderno para o mouse gamer Marvo M355 com polling USB, DPI, 9 botões, macros com pastas e perfis `.json`. |
 | **[RD7 TV Studio](https://github.com/RD7Void/rd7-tv-studio)** | `Tauri v2` `JS` `LG webOS` | Painel desktop para TVs LG webOS com controle remoto, instalação de apps, RD7 TV, temas e slideshow. |
 | **[Nexory Store](https://github.com/RD7Void/NexoryStore)** | `Android` `GitHub` | Aplicativo Android para buscar, baixar e instalar APKs e APKMs com atualizações automáticas pelo GitHub. |
@@ -57,7 +59,9 @@
 <div align="center">
 
 ![Rust](https://img.shields.io/badge/Rust-14151B?style=for-the-badge&logo=rust&logoColor=E02236)
-![TypeScript](https://img.shields.io/badge/TypeScript-14151B?style=for-the-badge&logo=typescript&logoColor=FF5A6E)
+![Go](https://img.shields.io/badge/Go-14151B?style=for-the-badge&logo=go&logoColor=FF5A6E)
+![TypeScript](https://img.shields.io/badge/TypeScript-14151B?style=for-the-badge&logo=typescript&logoColor=E02236)
+![Next.js](https://img.shields.io/badge/Next.js-14151B?style=for-the-badge&logo=nextdotjs&logoColor=FF5A6E)
 ![Python](https://img.shields.io/badge/Python-14151B?style=for-the-badge&logo=python&logoColor=E02236)
 ![C++](https://img.shields.io/badge/C%2B%2B-14151B?style=for-the-badge&logo=cplusplus&logoColor=FF5A6E)
 ![C#](https://img.shields.io/badge/C%23-14151B?style=for-the-badge&logo=sharp&logoColor=E02236)
